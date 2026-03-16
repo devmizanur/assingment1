@@ -1,0 +1,221 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:#f5f5f5;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:40px 0;
+}
+
+
+/* header */
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.menu{
+font-size:28px;
+cursor:pointer;
+}
+
+
+/* hero */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#f7e5e5;
+padding:40px;
+border-radius:12px;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero-text p{
+color:#666;
+margin-bottom:15px;
+}
+
+.hero-text h2{
+color:#ff2e74;
+margin-bottom:10px;
+}
+
+.btn{
+background:#ff2e74;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.hero-img img{
+width:300px;
+}
+
+
+/* section title */
+
+.section-title{
+font-size:28px;
+margin-bottom:20px;
+}
+
+
+/* categories */
+
+.categories{
+display:flex;
+gap:20px;
+}
+
+.cat-card{
+flex:1;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+border-radius:10px;
+color:white;
+font-size:22px;
+}
+
+.watch{
+background:#ffa534;
+}
+
+.bag{
+background:#ff2e74;
+}
+
+.shoes{
+background:#4c33ff;
+}
+
+.cat-card img{
+width:80px;
+}
+
+
+/* products */
+
+.products{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.product-card{
+background:white;
+border-radius:10px;
+padding:20px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-card img{
+width:200px;
+}
+
+.product-card p{
+color:#777;
+margin:10px 0;
+}
+
+.buy{
+background:black;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+
+/* newsletter */
+
+.newsletter{
+background:#f7e5e5;
+text-align:center;
+border-radius:10px;
+padding:60px;
+}
+
+.subscribe{
+margin-top:20px;
+display:flex;
+justify-content:center;
+}
+
+.subscribe input{
+padding:12px;
+width:300px;
+border:none;
+outline:none;
+}
+
+.subscribe button{
+background:#ff2e74;
+border:none;
+padding:12px 20px;
+color:white;
+}
+
+
+/* responsive */
+
+@media (max-width:992px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.products{
+grid-template-columns:1fr;
+}
+
+.categories{
+flex-wrap:wrap;
+}
+
+}
+
+
+@media (max-width:640px){
+
+.categories{
+flex-direction:column;
+}
+
+.subscribe{
+flex-direction:column;
+gap:10px;
+}
+
+.subscribe input{
+width:100%;
+}
+
+}
